@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "puxatudo"
+version = "0.1.0"
+description = "Automacao de navegador com Pydoll"
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "pydoll-python~=2.23.1",
+    "python-dotenv~=1.1",
+]
+
+[project.scripts]
+puxatudo = "puxatudo.main:run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/puxatudo"]
